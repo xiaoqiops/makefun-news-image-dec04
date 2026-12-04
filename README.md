@@ -41,6 +41,8 @@ DATE CHECK box instead.
 MAKEFUN_OUTPUT_DIR=./out python3 main.py
 ```
 
+Clean-room check: `env -i python3 -P -s main.py` reproduces `entry.png` byte-for-byte.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
